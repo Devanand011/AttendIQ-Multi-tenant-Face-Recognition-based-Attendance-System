@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+deepface
+mtcnn
+numpy
+pillow
+scikit-learn
+psycopg2-binary
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+opencv-python
+tf-keras
+sqlalchemy
