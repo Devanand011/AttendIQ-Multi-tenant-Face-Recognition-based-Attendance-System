@@ -1,6 +1,6 @@
 # AttendIQ
 
-Face recognition attendance for organizations. Employees look at a camera, get recognized, and mark attendance only when they are physically inside the office radius.
+Face recognition based attendance system for organizations. Employees look at the camera, get recognized, and mark attendance only when they are physically inside the office radius.
 
 Each organization gets its own isolated data and a shareable kiosk link that works in any browser.
 
